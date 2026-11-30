@@ -28,7 +28,7 @@ style: |
 
 # lab-solid
 
-## Les cinq principes SOLID appliqués à une application PHP MVC
+## LE principes SOLID SRP
 ## Projet : Gestion de Bibliothèque
 
 **Présenté par :** Khadija Gerrouj  
@@ -44,7 +44,7 @@ style: |
 
 ### 02. DÉFINITION DES PRINCIPES SOLID
 
-### 03. LES CINQ PRINCIPES SOLID
+### 03. LE  PRINCIPE SOLID SRP
 
 ---
 
@@ -116,13 +116,13 @@ Ils permettent de :
 
 # 02. LES CINQ PRINCIPES
 
-| Lettre | Principe | Idée simple |
-|:---:|---|---|
-| S | SRP | Une classe = une tâche |
-| O | OCP | Ajouter sans modifier |
-| L | LSP | Remplacer sans problème |
-| I | ISP | Petites interfaces |
-| D | DIP | Utiliser des interfaces |
+| Lettre | Nom complet | Principe | Idée simple |
+|:---:|---|:---:|---|
+| S | **Single Responsibility Principle** | SRP | Une classe = une tâche |
+| O | **Open/Closed Principle** | OCP | Ajouter sans modifier |
+| L | **Liskov Substitution Principle** | LSP | Remplacer sans problème |
+| I | **Interface Segregation Principle** | ISP | Petites interfaces |
+| D | **Dependency Inversion Principle** | DIP | Utiliser des interfaces |
 
 <!-- ### Présentation orale
 
@@ -134,7 +134,7 @@ Ils permettent de :
 
 <!-- _class: title -->
 
-# 03. LES CINQ PRINCIPES SOLID
+# 03. LE PRINCIPE SRP :
 
 ---
 
@@ -161,105 +161,6 @@ Une classe doit faire une seule tâche.
 1. SRP signifie responsabilité unique.
 2. Une classe doit faire une seule tâche.
 3. Cela permet d'avoir un code bien organisé. -->
-
----
-
-# 03.2 OCP
-
-## Open/Closed Principle
-
-### Ouvert / Fermé
-
-**Définition :**
-
-Nous pouvons ajouter une fonction sans modifier le code existant.
-
-### Exemple dans notre bibliothèque
-
-Nous avons des livres papier.
-
-Nous voulons ajouter des livres numériques.
-
-Nous créons une nouvelle classe :
-
-`LivreNumerique`
-
-Sans changer le code des livres papier.
-
-**Objectif :** ajouter des fonctions facilement.
-
-<!-- ### Présentation orale
-
-1. OCP signifie ouvert à l'extension et fermé à la modification.
-2. Nous pouvons ajouter une nouvelle fonctionnalité.
-3. Sans modifier le code existant. -->
-
----
-
-# 03.3 LSP
-
-## Liskov Substitution Principle
-
-### Substitution de Liskov
-
-**Définition :**
-
-Une classe enfant peut remplacer sa classe parent sans erreur.
-
-
-
-**Objectif :** utiliser l'héritage correctement.
-
-<!-- ### Présentation orale
-
-1. LSP signifie substitution de Liskov.
-2. Une classe enfant peut remplacer sa classe parent.
-3. Sans créer de problème dans le programme. -->
-
----
-
-# 03.4 ISP
-
-## Interface Segregation Principle
-
-### Séparation des interfaces
-
-**Définition :**
-
-Une classe utilise seulement les méthodes dont elle a besoin.
-
-
-
-**Objectif :** éviter les interfaces avec trop de méthodes.
-<!-- 
-### Présentation orale
-
-1. ISP signifie ségrégation des interfaces.
-2. Une classe utilise seulement les méthodes nécessaires.
-3. Cela rend le code plus simple. -->
-
----
-
-# 03.5 DIP
-
-## Dependency Inversion Principle
-
-### Inversion des dépendances
-
-**Définition :**
-
-Une classe ne doit pas dépendre directement d'une autre classe précise.
-
-Elle doit utiliser une interface.
-
-
-**Objectif :** réduire les dépendances entre les classes.
-
-<!-- ### Présentation orale
-
-1. DIP signifie inversion des dépendances.
-2. Les classes utilisent des interfaces.
-3. Cela rend le code plus flexible. -->
 
 ---
 
